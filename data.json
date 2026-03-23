@@ -1,0 +1,143 @@
+{
+  "website": "https://www.360viewbusiness.com",
+  "company_info": {
+    "name": "360 View Business",
+    "industry": "Virtual Tour & VR Services",
+    "headquarters": "Pune, Maharashtra, India",
+    "founded": "2016",
+    "team_size": "2-10",
+    "specialties": [
+      "360 Virtual Tours",
+      "Google Street View",
+      "VR Photography",
+      "Drone Photography",
+      "Website Development"
+    ]
+  },
+  "home_page": {
+    "headline": "Get More Customers With Google 360° Virtual Tours",
+    "description": "Virtual tours for hotels, real estate, showrooms & local businesses to increase visibility and trust using VR technology",
+    "stats": {
+      "experience": "10+ years",
+      "projects": "1000+ virtual tours delivered"
+    },
+    "industries": [
+      "Hotels",
+      "Hospitals",
+      "Retail Stores",
+      "Real Estate",
+      "Institutes",
+      "Gyms & Spas"
+    ],
+    "features": [
+      "Google Trusted Photographer",
+      "High-resolution 360 images",
+      "Google Maps compatibility",
+      "Boost engagement and walk-ins"
+    ]
+  },
+  "services_page": {
+    "main_services": [
+      {
+        "name": "360° Virtual Tours",
+        "description": "High-quality immersive tours for business spaces"
+      },
+      {
+        "name": "Google Street View Integration",
+        "description": "Publish tours directly on Google Maps and search"
+      },
+      {
+        "name": "VR Photography",
+        "description": "Professional 360° photography using VR equipment"
+      },
+      {
+        "name": "Website Integration",
+        "description": "Embed tours into business websites"
+      },
+      {
+        "name": "SEO Optimization",
+        "description": "Improve online visibility and rankings"
+      }
+    ],
+    "process": [
+      {
+        "step": 1,
+        "title": "Site Assessment & Planning",
+        "description": "Align with business goals and plan virtual tour"
+      },
+      {
+        "step": 2,
+        "title": "360 Photography",
+        "description": "Capture high-resolution images using professional equipment"
+      },
+      {
+        "step": 3,
+        "title": "Optimization & Publishing",
+        "description": "Publish on Google Maps and website"
+      }
+    ]
+  },
+  "portfolio_page": {
+    "categories": [
+      "Shops",
+      "Hotels",
+      "Hospitals",
+      "Institutes",
+      "Real Estate",
+      "Gym & Spa"
+    ]
+  },
+  "case_studies_page": {
+    "industries": ["Hospitality", "Retail", "Real Estate", "Healthcare", "Corporate"],
+    "case_studies": [
+      {
+        "client": "ASUS",
+        "location": "Mumbai",
+        "category": "Retail",
+        "results": ["40% increase in 'near me' searches", "Improved Google Maps visibility", "Higher virtual footfall"]
+      },
+      {
+        "client": "Venkatesh Lake Life",
+        "location": "Pune",
+        "category": "Real Estate",
+        "results": ["24/7 virtual property tours", "Better engagement for NRI buyers", "Interactive hotspots"]
+      },
+      {
+        "client": "Sionnah",
+        "location": "Mumbai",
+        "category": "Retail",
+        "results": ["Increased session duration", "Luxury showcase in 8K", "Easy social media sharing"]
+      }
+    ]
+  },
+  "pricing_page": {
+    "packages": [
+      {
+        "name": "Basic",
+        "price": "₹2000 per 1000 sq.ft",
+        "features": ["Up to 6 panoramic views", "Google Street View", "Custom virtual tour", "SEO optimization"]
+      },
+      {
+        "name": "Standard",
+        "price": "₹5000 per 3000 sq.ft",
+        "features": ["Up to 15 panoramic views", "Google Street View", "Website integration", "SEO optimization"]
+      },
+      {
+        "name": "Premium",
+        "price": "Custom Quote",
+        "features": ["Advanced features", "Custom solutions"]
+      }
+    ]
+  },
+  "contact_page": {
+    "cta": "Get a Free Consultation",
+    "features": ["Google certified", "Serving clients across India", "Fast turnaround", "SEO optimized tours"],
+    "form_fields": ["Name", "Email", "Mobile", "Service Type"]
+  },
+  "extra_business_info": {
+    "delivery_time": "48 hours approx",
+    "shoot_duration": "1-2 hours",
+    "publishing_platforms": ["Google Maps", "Google Business Profile", "Website embed"],
+    "benefits": ["Increase engagement", "Boost conversions", "Improve trust", "Enhance online visibility"]
+  }
+}
